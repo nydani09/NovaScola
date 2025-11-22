@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Scola</title>
+    <link rel="stylesheet" href="/pagesdesign/login.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div id="fejlec1">
+        <table>
+            <tr id="fejlec11">
+                <th id="datum"></th>
+                <th id="bemutatkozas">
+                    <a href="rolunk.html" class="origin">RÓLUNK</a></th>
+                <th id="tantargyak">
+                    <a href="targyak.html" class="origin">TANTÁRGYAK</a></th>
+                <th id="tanarok">
+                    <a href="tanarok.html" class="origin">TANÁROK</a></th>
+                <th id="diakok">
+                  <a href="diakok.html" class="origin">DIÁKOK</a></th>
+                <th id="esemenyek">
+                    <a href="esemenyek.html" class="origin">ESEMÉNYEK</a></th>
+                <th id="hirek">
+                    <a href="hirek.html" class="origin">HÍREK</a></th>
+                <th id="naptar">
+                    <a href="naptar.html" class="origin">NAPTÁR</a></th>
+                <th class="buttons">
+                    <a href="login.html" class="origin"><button id="login">Bejelentkezés</button></a>
+                </th>
+            </tr>
+        </table>
+    </div>
+    
+    <a href="/index.html"><img id="logo" src="/pics/logo.png"></a>
+    
+    <img id="suli" src="/pics/rolunkpic.jpg">
+    <h4 id="visszajelzes"></h4>
+    <div class="bejelentkezofelulet">
+        
+        <form class="bejelentkezes">
+            <h2 class="bfelirat">BEJELENTKEZÉS</h2>
+            <hr>
+            <input class="textinput" type="text" placeholder="Email cím"><br>
+            <input class="passwordinput" type="password" placeholder="Jelszó"><br>
+            <a href="forgottenpassword.html"><p class="forgotten">Elfelejtett jelszó</p></a>
+            <button class="logingomb" type="button" id="loginBtn">Bejelentkezés</button> 
+            <p class="notregistered">Még nem regisztrált?</p>
+            <a class="register" href="signup.html">Regisztráció</a>
+        </form>
+    </div>
+    
+
+    <script src="/pagesscript/login.js" defer></script>
+</body>
+</html>

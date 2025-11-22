@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Scola</title>
+    <link rel="stylesheet" href="../pagesdesign/signup.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div id="fejlec1">
+        <table>
+            <tr id="fejlec11">
+                <th id="datum"></th>
+                <th id="bemutatkozas">
+                    <a href="rolunk.html" class="origin">RÓLUNK</a></th>
+                <th id="tantargyak">
+                    <a href="targyak.html" class="origin">TANTÁRGYAK</a></th>
+                <th id="tanarok">
+                    <a href="tanarok.html" class="origin">TANÁROK</a></th>
+                <th id="diakok">
+                  <a href="diakok.html" class="origin">DIÁKOK</a></th>
+                <th id="esemenyek">
+                    <a href="esemenyek.html" class="origin">ESEMÉNYEK</a></th>
+                <th id="hirek">
+                    <a href="hirek.html" class="origin">HÍREK</a></th>
+                <th id="naptar">
+                    <a href="naptar.html" class="origin">NAPTÁR</a></th>
+                <th class="buttons">
+                    <a href="login.html" class="origin"><button id="login">Bejelentkezés</button></a>
+                </th>
+            </tr>
+        </table>
+    </div>
+
+    <a href="/index.html"><img id="logo" src="/pics/oe.png"></a>
+    <img id="suli" src="/pics/oes.jpg">
+    
+    <div class="bejelentkezofelulet">
+        
+        <form id="bejelentkezes">
+            <h2 class="bfelirat">REGISZTRÁCIÓ</h2>
+            <hr>
+            <input class="nameinput" type="text" placeholder="Teljes név"><br>
+            <input class="textinput" type="text" placeholder="Email cím"><br>
+            <input class="passwordinput" type="password" placeholder="Jelszó"><br>
+            <a class="textfelhasznalotipus">Felhasználó tipusa: </a>
+            <select id="identity">
+                <option id="parent">Szülő</option>
+                <option id="student">Tanuló</option>
+                <option id="teacher">Tanár</option>
+            </select><br>
+            <input class="checkbox" type="checkbox">
+            <a class="toCheckbox">Emlékezz rám</a><br>
+            <button class="logingomb">Regisztráció</button> 
+            
+        </form>
+    </div>
+    <script src="../script.js"></script>
+    <script src="../pagesscript/signup.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+body{
+    background-image: url('../pics/background.jpg');
+    background-size: cover; /* A kép teljesen kitölti a háttért */
+    background-position: center; /* A kép középre igazítása */
+    background-repeat: no-repeat; /* A kép nem ismétlődik */
+    background-attachment:fixed; /* A kép nem görgődjön az oldallal */
+}
+table{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    color: #E7ECF0;
+    padding: 5px;
+    border: #E7ECF0 solid 3px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th.right-align {
+    text-align: right;
+    padding-right: 20px;
+    margin-left: 10px; /* Távolság a gombok között */
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+    cursor: pointer;
+    margin-right:100px;
+}
+
+#fejlec1 {
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    width: 100%;
+    background-color: #243A6C;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    position: relative;
+
+}
+
+.buttons button {
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size:30px;
+    border: 2px solid black;
+    border-radius:10px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+
+#login{
+    background-color: #E7ECF0;
+    color: #243A6C;
+    margin-right:5px;
+    font-size: medium;
+}
+
+#login:hover{
+    color: #E7ECF0;
+    background-color: #243A6C;
+}
+
+
+.bejelentkezes{
+    background-image: url(../pics/blue-stationery-table.jpg);
+    margin: 20px 500px 200px 500px;
+    text-align:center;
+    padding: 10px;
+    border-radius:15px;
+}
+
+.bfelirat{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #243A6C;
+}
+
+.textinput{
+    font-size: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.passwordinput{
+    font-size: 25px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.logingomb{
+    font-size: 25px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: rgb(218, 218, 226);
+    font-weight: bold;
+    cursor: pointer;
+    width: 45%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.logingomb:hover{
+    background-color: #6c2448;
+    color:#E7ECF0
+}
+
+.forgotten{
+    margin-top: 2px;
+    margin-bottom: 30px;
+    margin-left: -210px;
+    color: #243A6C;
+}
+
+.forgotten:hover{
+    text-decoration-line: underline;
+}
+
+a{
+    text-decoration: none;
+}
+
+.notregistered{
+    margin-top: 3px;
+    color: #243A6C;
+}
+.register{
+    text-decoration: none;
+    color: #243A6C;
+}
+
+.register:hover{
+    text-decoration: underline;
+}
+
+#logo{
+    margin-top: 10px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#suli{
+    margin-right: 100px;
+    width: 380px;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-left: 800px;
+}
+
+#visszajelzes{
+    text-align: center;
+    margin-top: 10px;
+}

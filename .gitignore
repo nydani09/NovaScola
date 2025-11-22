@@ -1,0 +1,23 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+
+# IDE-k
+.idea/
+.vscode/
+
+# Env fájlok
+.env
+*.db
+*.sqlite
+
+# Egyéb
+*.log
+*.csv
+*.xlsx
+.DS_Store
+.png
+.vsidx

@@ -1,0 +1,28 @@
+#szovegdoboz{
+    margin-top: 70px;
+    margin-bottom: 600px;
+}
+
+#szoveg{
+    text-align: center;
+    text-shadow: 4cap;
+    margin-bottom: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#bgomb{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: black;
+
+}
+
+#bgomb:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#diakok{
+    color: #f1c40f;
+}

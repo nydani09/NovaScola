@@ -1,0 +1,274 @@
+body{
+    background-image: url('../../pics/background.jpg');
+    background-size: cover; /* A kép teljesen kitölti a háttért */
+    background-position: center; /* A kép középre igazítása */
+    background-repeat: no-repeat; /* A kép nem ismétlődik */
+    background-attachment: fixed; /* A kép nem görgődjön az oldallal */
+}
+table{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    color: #E7ECF0;
+    padding: 5px;
+    border: #E7ECF0 solid 3px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th.right-align {
+    text-align: right;
+    padding-right: 20px;
+    margin-left: 10px; /* Távolság a gombok között */
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+    cursor: pointer;
+    margin-right:100px;
+}
+
+#fejlec1 {
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    width: 100%;
+    background-color: #243A6C;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    position: relative;
+
+}
+
+.buttons button {
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size:30px;
+    border: 2px solid black;
+    border-radius:10px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.profile{
+    width:50px;
+}
+
+.profile:hover{
+    background-color: white;
+}
+
+
+#logo{
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+#suli{
+    display: inline-block;
+    margin-top: 30px;
+    width: 380px;
+    border-radius: 10px;
+}
+
+.focim {
+    display: inline-block; /* Fontos! */
+    margin: 100px; /* Minden oldalra */
+    margin-top: 100px; /* Csak felülre */
+    margin: 20px 10px; /* Függőleges/vízszintes */
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.firstcontent{
+    margin-top: 60px;
+    background-color: rgb(221, 211, 211);
+    margin: 60px 30px 60px 30px;
+    border-radius: 10px;
+}
+
+.ispic{
+    width: 450px;
+    height: 250px;
+    margin: 20px 20px 20px 20px;
+    border-radius: 10px;
+}
+
+.text1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    color: black;
+    padding-left: 5px;
+    margin-right: 50px;
+    margin: 20px 20px 20px 20px;
+}
+
+.secondcontent{
+    background-color: rgb(221, 211, 211);
+    margin: 0px 30px 60px 30px;
+    border-radius: 10px;
+}
+
+.pingpong{
+    width: 450px;
+    height: 250px;
+    margin: 20px 0px 20px 200px;
+    border-radius: 10px;
+}
+
+.thirdcontent{
+    background-color: rgb(221, 211, 211);
+    margin: 0px 30px 60px 30px;
+    border-radius: 10px;
+}
+
+.nova-footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 40px 0 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 30px;
+    padding: 0 15px;
+  }
+  
+  .footer-section h3 {
+    color: #f1c40f;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+  }
+  
+  .footer-map {
+    margin-top: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  
+  .footer-section p, .footer-section a {
+    color: #bdc3c7;
+    line-height: 1.6;
+  }
+  
+  .footer-section a:hover {
+    color: #f1c40f;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+  
+  .social-icons a {
+    color: #ecf0f1;
+    font-size: 1.5rem;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #1a252f;
+    margin-top: 30px;
+  }
+  
+  @media (max-width: 768px) {
+    .footer-section {
+      flex: 100%;
+      text-align: center;
+    }
+    
+    .footer-map {
+      max-width: 300px;
+      margin: 0 auto;
+    }
+    
+    .social-icons {
+      justify-content: center;
+    }
+  }
+
+  #profil {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.profile-info {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    display: none;
+    z-index: 1000;
+    text-align: left;
+}
+
+#profil:hover .profile-info {
+    display: block;
+}
+
+.profile-info h3 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.profile-info p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.profile-info .edit-profile {
+    display: block;
+    margin-top: 10px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.profile-info .edit-profile:hover {
+    text-decoration: underline;
+}
+
+.profile {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.profile:hover {
+    opacity: 0.8;
+}
+
+.kijelentkezes{
+  text-decoration: none;
+}
+
+.kijelentkezes:hover{
+  text-decoration: underline;
+}
